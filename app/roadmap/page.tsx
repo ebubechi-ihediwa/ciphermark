@@ -4,8 +4,8 @@ import Roadmap from "@/components/Roadmap";
 import ContactCTA from "@/components/ContactCTA";
 
 export const metadata: Metadata = {
-  title: "Roadmap — CipherMark",
-  description: "What CipherMark is building next, from biometric attendance to pan-African compliance tooling.",
+  title: "Roadmap — GhostGuard",
+  description: "What GhostGuard is building next, from biometric attendance to pan-African compliance tooling.",
 };
 
 export default function RoadmapPage() {

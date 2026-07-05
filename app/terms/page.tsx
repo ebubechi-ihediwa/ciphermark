@@ -2,40 +2,40 @@ import type { Metadata } from "next";
 import PageHero from "@/components/PageHero";
 
 export const metadata: Metadata = {
-  title: "Terms of Use — CipherMark",
-  description: "The terms governing use of the CipherMark workforce security platform.",
+  title: "Terms of Use — GhostGuard",
+  description: "The terms governing use of the GhostGuard workforce security platform.",
 };
 
 const sections = [
   {
     title: "1. Acceptance of terms",
     body: [
-      "By accessing or using CipherMark, you agree to these Terms of Use. If you are using CipherMark on behalf of an organization, you are agreeing on that organization's behalf, and 'you' refers to that organization.",
+      "By accessing or using GhostGuard, you agree to these Terms of Use. If you are using GhostGuard on behalf of an organization, you are agreeing on that organization's behalf, and 'you' refers to that organization.",
     ],
   },
   {
     title: "2. Who this service is for",
     body: [
-      "CipherMark is provided to employers and organizations (\"Customers\") to verify attendance and identity for their workforce. Individual employees interact with the platform through their employer's account and are bound by their employer's use of the service.",
+      "GhostGuard is provided to employers and organizations (\"Customers\") to verify attendance and identity for their workforce. Individual employees interact with the platform through their employer's account and are bound by their employer's use of the service.",
     ],
   },
   {
     title: "3. Customer responsibilities",
     body: [
       "Customers are responsible for obtaining valid, informed consent from employees before enrolling their biometric data, and for complying with applicable labor and data protection law in their jurisdiction.",
-      "Customers must not use CipherMark for any purpose beyond legitimate workforce attendance and security verification.",
+      "Customers must not use GhostGuard for any purpose beyond legitimate workforce attendance and security verification.",
     ],
   },
   {
     title: "4. Service availability",
     body: [
-      "We aim for high availability but do not guarantee uninterrupted access. Scheduled maintenance and updates will be communicated where practical. CipherMark is provided \"as is\" during the current beta and early-access phase, without warranties of any kind beyond those required by law.",
+      "We aim for high availability but do not guarantee uninterrupted access. Scheduled maintenance and updates will be communicated where practical. GhostGuard is provided \"as is\" during the current beta and early-access phase, without warranties of any kind beyond those required by law.",
     ],
   },
   {
     title: "5. Data ownership",
     body: [
-      "Customers retain ownership of the attendance, biometric, and location data generated through their use of CipherMark. CipherMark acts as a processor of this data on the Customer's behalf, as described in our Privacy Policy.",
+      "Customers retain ownership of the attendance, biometric, and location data generated through their use of GhostGuard. GhostGuard acts as a processor of this data on the Customer's behalf, as described in our Privacy Policy.",
     ],
   },
   {
@@ -47,7 +47,7 @@ const sections = [
   {
     title: "7. Limitation of liability",
     body: [
-      "To the maximum extent permitted by law, CipherMark Ltd is not liable for indirect, incidental, or consequential damages arising from use of the platform, including payroll decisions made based on platform data.",
+      "To the maximum extent permitted by law, GhostGuard Ltd is not liable for indirect, incidental, or consequential damages arising from use of the platform, including payroll decisions made based on platform data.",
     ],
   },
   {
@@ -68,7 +68,7 @@ const sections = [
   },
   {
     title: "11. Contact",
-    body: ["Questions about these terms can be sent to hello@ciphermark.io."],
+    body: ["Questions about these terms can be sent to hello@ghostguard.com."],
   },
 ];
 

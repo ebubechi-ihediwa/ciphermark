@@ -6,9 +6,9 @@ import TrustCompliance from "@/components/TrustCompliance";
 import ContactCTA from "@/components/ContactCTA";
 
 export const metadata: Metadata = {
-  title: "About — CipherMark",
+  title: "About — GhostGuard",
   description:
-    "CipherMark is building the African standard for workforce security — the team, the mission, and why now.",
+    "GhostGuard is building the African standard for workforce security — the team, the mission, and why now.",
 };
 
 export default function AboutPage() {
@@ -17,7 +17,7 @@ export default function AboutPage() {
       <PageHero
         eyebrow="About"
         title="We are building a product, not running an agency"
-        body="CipherMark Ltd is a Nigeria-based startup building AI-powered workforce verification infrastructure for enterprises and governments across Africa."
+        body="GhostGuard Ltd is a Nigeria-based startup building AI-powered workforce verification infrastructure for enterprises and governments across Africa."
       />
       <WhyNow />
       <Team />

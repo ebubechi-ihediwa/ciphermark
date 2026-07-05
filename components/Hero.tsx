@@ -16,7 +16,7 @@ export default function Hero() {
           Trusted platform for workforce security
         </h1>
         <p className="text-base md:text-lg text-gray-400 max-w-2xl mx-auto leading-relaxed mb-10">
-          CipherMark uses facial recognition, GPS intelligence, and behavioral
+          GhostGuard uses facial recognition, GPS intelligence, and behavioral
           analytics to eliminate ghost workers, verify attendance in real time,
           and detect anomalies before payroll runs.
         </p>

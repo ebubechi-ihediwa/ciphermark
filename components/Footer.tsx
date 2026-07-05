@@ -68,8 +68,8 @@ export default function Footer() {
         </div>
 
         <div className="mt-16 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-500">
-          <p>&copy; 2026 CipherMark Ltd. All rights reserved.</p>
-          <p>hello@ciphermark.io</p>
+          <p>&copy; 2026 GhostGuard Ltd. All rights reserved.</p>
+          <p>hello@ghostguard.com</p>
         </div>
       </div>
     </footer>

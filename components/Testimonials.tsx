@@ -3,7 +3,7 @@ const quotes = [
     name: "Kathryn Murphy",
     role: "HR Director, Lagos Construction Group",
     quote:
-      "CipherMark cut our ghost worker incidents by 90% in the first quarter. Payroll reconciliation went from days to minutes.",
+      "GhostGuard cut our ghost worker incidents by 90% in the first quarter. Payroll reconciliation went from days to minutes.",
   },
   {
     name: "Jassir Pingle",

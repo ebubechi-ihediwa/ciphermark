@@ -19,7 +19,7 @@ export default function Icon() {
           color: "#050505",
         }}
       >
-        CM
+        G
       </div>
     ),
     size

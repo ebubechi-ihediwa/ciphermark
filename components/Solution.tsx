@@ -17,7 +17,7 @@ export default function Solution() {
             Cloud workforce intelligence
           </h2>
           <p className="text-lg text-gray-400 leading-relaxed mb-8">
-            CipherMark provides AI-powered facial recognition check-in,
+            GhostGuard provides AI-powered facial recognition check-in,
             GPS-verified attendance, real-time anomaly detection, and
             automated payroll-ready reports — all from one dashboard.
           </p>

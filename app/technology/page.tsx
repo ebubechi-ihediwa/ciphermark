@@ -6,9 +6,9 @@ import TrustCompliance from "@/components/TrustCompliance";
 import ContactCTA from "@/components/ContactCTA";
 
 export const metadata: Metadata = {
-  title: "Technology — CipherMark",
+  title: "Technology — GhostGuard",
   description:
-    "The AI models, GPU inference stack, and cloud infrastructure behind CipherMark's real-time biometric verification.",
+    "The AI models, GPU inference stack, and cloud infrastructure behind GhostGuard's real-time biometric verification.",
 };
 
 export default function TechnologyPage() {

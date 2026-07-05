@@ -37,7 +37,7 @@ export default function WhyNow() {
         </h2>
         <p className="text-lg text-gray-400 leading-relaxed">
           Africa&apos;s formal workforce is digitizing faster than its
-          verification systems. CipherMark gives organizations the AI
+          verification systems. GhostGuard gives organizations the AI
           infrastructure to prove — in real time — that the person paid is the
           person who showed up.
         </p>

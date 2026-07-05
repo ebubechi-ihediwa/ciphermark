@@ -7,9 +7,9 @@ import Pricing from "@/components/Pricing";
 import ContactCTA from "@/components/ContactCTA";
 
 export const metadata: Metadata = {
-  title: "Product — CipherMark",
+  title: "Product — GhostGuard",
   description:
-    "AI facial recognition check-in, GPS geofencing, anomaly detection, and automated payroll reports — the CipherMark product, feature by feature.",
+    "AI facial recognition check-in, GPS geofencing, anomaly detection, and automated payroll reports — the GhostGuard product, feature by feature.",
 };
 
 export default function ProductPage() {

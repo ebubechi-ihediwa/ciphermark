@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import PageHero from "@/components/PageHero";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy — CipherMark",
-  description: "How CipherMark collects, uses, and protects biometric, location, and attendance data.",
+  title: "Privacy Policy — GhostGuard",
+  description: "How GhostGuard collects, uses, and protects biometric, location, and attendance data.",
 };
 
 const sections = [
@@ -29,7 +29,7 @@ const sections = [
   {
     title: "3. Consent",
     body: [
-      "Biometric enrollment requires explicit, informed consent from each employee before their first check-in. Employers using CipherMark are responsible for obtaining and documenting this consent as part of onboarding, and CipherMark provides the enrollment flow to support it.",
+      "Biometric enrollment requires explicit, informed consent from each employee before their first check-in. Employers using GhostGuard are responsible for obtaining and documenting this consent as part of onboarding, and GhostGuard provides the enrollment flow to support it.",
     ],
   },
   {
@@ -56,7 +56,7 @@ const sections = [
   {
     title: "7. Your rights",
     body: [
-      "Depending on your jurisdiction, you may have the right to access, correct, or request deletion of your data. Requests should be directed to your employer's CipherMark administrator, or to hello@ciphermark.io if you are unsure who that is.",
+      "Depending on your jurisdiction, you may have the right to access, correct, or request deletion of your data. Requests should be directed to your employer's GhostGuard administrator, or to hello@ghostguard.com if you are unsure who that is.",
     ],
   },
   {
@@ -73,7 +73,7 @@ const sections = [
   },
   {
     title: "10. Contact",
-    body: ["Questions about this policy can be sent to hello@ciphermark.io."],
+    body: ["Questions about this policy can be sent to hello@ghostguard.com."],
   },
 ];
 

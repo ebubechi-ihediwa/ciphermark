@@ -14,8 +14,8 @@ export default function ContactForm() {
         <p className="text-sm text-gray-400">
           We&apos;ll get back to you within one business day. For anything urgent,
           email{" "}
-          <a href="mailto:hello@ciphermark.io" className="text-[#c6ff00] hover:underline">
-            hello@ciphermark.io
+          <a href="mailto:hello@ghostguard.com" className="text-[#c6ff00] hover:underline">
+            hello@ghostguard.com
           </a>
           .
         </p>

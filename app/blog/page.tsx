@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import PageHero from "@/components/PageHero";
 
 export const metadata: Metadata = {
-  title: "Blog — CipherMark",
+  title: "Blog — GhostGuard",
   description: "Insights on workforce security, biometric verification, and payroll fraud prevention across Africa.",
 };
 
@@ -17,7 +17,7 @@ const posts = [
   {
     title: "What 'liveness detection' actually stops",
     excerpt:
-      "Facial recognition alone isn't fraud-proof — a photo held up to a camera can fool a naive matcher. Liveness detection is the difference between verifying a person and verifying a picture of one. We break down how CipherMark's anti-spoofing layer works.",
+      "Facial recognition alone isn't fraud-proof — a photo held up to a camera can fool a naive matcher. Liveness detection is the difference between verifying a person and verifying a picture of one. We break down how GhostGuard's anti-spoofing layer works.",
     date: "February 2026",
     readTime: "3 min read",
   },

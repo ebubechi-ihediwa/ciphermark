@@ -4,8 +4,8 @@ import PageHero from "@/components/PageHero";
 import ContactForm from "./ContactForm";
 
 export const metadata: Metadata = {
-  title: "Contact — CipherMark",
-  description: "Request a demo, join the beta waitlist, or talk to CipherMark about enterprise workforce security.",
+  title: "Contact — GhostGuard",
+  description: "Request a demo, join the beta waitlist, or talk to GhostGuard about enterprise workforce security.",
 };
 
 export default function ContactPage() {
@@ -14,7 +14,7 @@ export default function ContactPage() {
       <PageHero
         eyebrow="Contact"
         title="Request a demo"
-        body="Tell us about your team and we'll show you CipherMark running on real workforce data."
+        body="Tell us about your team and we'll show you GhostGuard running on real workforce data."
       />
       <section className="py-16 px-6 max-w-5xl mx-auto grid md:grid-cols-3 gap-10">
         <div className="md:col-span-2">
@@ -24,8 +24,8 @@ export default function ContactPage() {
           <div className="crypto-card p-6">
             <Mail className="w-5 h-5 text-[#c6ff00] mb-3" />
             <div className="text-sm font-semibold text-white mb-1">Email us directly</div>
-            <a href="mailto:hello@ciphermark.io" className="text-sm text-gray-400 hover:text-white">
-              hello@ciphermark.io
+            <a href="mailto:hello@ghostguard.com" className="text-sm text-gray-400 hover:text-white">
+              hello@ghostguard.com
             </a>
           </div>
           <div className="crypto-card p-6">

@@ -6,9 +6,9 @@ import Testimonials from "@/components/Testimonials";
 import ContactCTA from "@/components/ContactCTA";
 
 export const metadata: Metadata = {
-  title: "Market — CipherMark",
+  title: "Market — GhostGuard",
   description:
-    "CipherMark's target market, launch countries, revenue model, and early enterprise traction across Africa.",
+    "GhostGuard's target market, launch countries, revenue model, and early enterprise traction across Africa.",
 };
 
 export default function MarketPage() {

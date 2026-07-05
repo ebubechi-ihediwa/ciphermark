@@ -123,7 +123,7 @@ export default function ProductVisuals() {
       <div className="mb-16 max-w-3xl text-center mx-auto">
         <p className="crypto-label mb-4">Inside The Platform</p>
         <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-4 text-white leading-tight">
-          What CipherMark looks like in the field
+          What GhostGuard looks like in the field
         </h2>
         <p className="text-lg text-gray-400 leading-relaxed">
           Product previews below reflect the current UI direction with sample

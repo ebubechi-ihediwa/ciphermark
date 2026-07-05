@@ -32,7 +32,7 @@ export default function TrustCompliance() {
           Biometric data deserves stricter rules than a login password
         </h2>
         <p className="text-lg text-gray-400 leading-relaxed">
-          CipherMark processes facial and location data on real employees
+          GhostGuard processes facial and location data on real employees
           across enterprise and government sites. We treat data protection as
           core infrastructure, not an afterthought.
         </p>
@@ -50,7 +50,7 @@ export default function TrustCompliance() {
 
       <div className="crypto-card p-6 flex flex-col sm:flex-row items-center justify-between gap-4">
         <p className="text-sm text-gray-400">
-          CipherMark Ltd is a registered company in Nigeria. Read our{" "}
+          GhostGuard Ltd is a registered company in Nigeria. Read our{" "}
           <a href="/privacy" className="text-[#c6ff00] hover:underline">
             Privacy Policy
           </a>{" "}

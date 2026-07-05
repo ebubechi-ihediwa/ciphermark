@@ -39,7 +39,7 @@ export default function AITechnology() {
         <p className="text-lg text-gray-400 leading-relaxed">
           Real-time facial recognition across large workforces requires
           low-latency GPU inference for sub-second identity verification at
-          scale. This is the engine underneath every CipherMark check-in.
+          scale. This is the engine underneath every GhostGuard check-in.
         </p>
       </div>
 

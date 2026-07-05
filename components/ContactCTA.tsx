@@ -10,7 +10,7 @@ export default function ContactCTA() {
         </h2>
         <p className="text-lg text-gray-400 leading-relaxed mb-10 max-w-xl mx-auto">
           Join 320+ enterprises on our beta waitlist. Request a demo and see
-          CipherMark in action.
+          GhostGuard in action.
         </p>
         <div className="flex flex-wrap items-center justify-center gap-5 mb-6">
           <Link href="/contact" className="crypto-btn-primary px-8 py-3.5 text-base">
@@ -20,7 +20,7 @@ export default function ContactCTA() {
             Request Demo
           </Link>
         </div>
-        <p className="text-sm text-gray-500">hello@ciphermark.io</p>
+        <p className="text-sm text-gray-500">hello@ghostguard.com</p>
       </div>
     </section>
   );
